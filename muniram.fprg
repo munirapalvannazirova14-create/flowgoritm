@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="muniram"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-26 03:58:19 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtU0ZNRU1ESjsyMDI2LTExLTI2OzAzOjQ2OjA1IFBNOzI5NzA="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtU0ZNRU1ESjsyMDI2LTExLTI2OzAzOjU4OjE5IFBNOzE7MzA4Ng=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="narx" type="Integer" array="False" size=""/>
+            <declare name="masofa" type="Real" array="False" size=""/>
+            <output expression="&quot;narxingizni kiriting&quot;" newline="True"/>
+            <input variable="narx"/>
+            <output expression="&quot;masofani kiriting&quot;" newline="True"/>
+            <input variable="masofa"/>
+            <if expression="narx&gt;=250 and masofa&gt;=13">
+                <then>
+                    <output expression="&quot;bepul&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;pulli&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
