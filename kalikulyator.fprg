@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="kalikulyator"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-12 03:27:47 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtU0ZNRU1ESjsyMDI2LTEyLTEyOzAyOjU2OjUxIFBNOzI5Njc="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtU0ZNRU1ESjsyMDI2LTEyLTEyOzAzOjI3OjQ3IFBNOzE7MzA3OQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, c" type="Real" array="False" size=""/>
+            <declare name="amal" type="String" array="False" size=""/>
+            <output expression="&quot;birinchi son&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;amal(+,-,*,/)&quot;" newline="True"/>
+            <input variable="amal"/>
+            <output expression="&quot;ikkinchi son&quot;" newline="True"/>
+            <input variable="c"/>
+            <if expression="amal==&quot;+&quot;">
+                <then>
+                    <output expression="a+c" newline="True"/>
+                </then>
+                <else>
+                    <if expression="amal==&quot;-&quot;">
+                        <then>
+                            <output expression="a-c" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="amal==&quot;*&quot;">
+                                <then>
+                                    <output expression="a*c" newline="True"/>
+                                </then>
+                                <else>
+                                    <if expression="amal==&quot;/&quot;">
+                                        <then>
+                                            <if expression="c==0">
+                                                <then>
+                                                    <output expression="&quot;xato nolga bolish&quot;" newline="True"/>
+                                                </then>
+                                                <else>
+                                                    <output expression="a/c" newline="True"/>
+                                                </else>
+                                            </if>
+                                        </then>
+                                        <else>
+                                            <output expression="&quot;amal notogri&quot;" newline="True"/>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
